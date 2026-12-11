@@ -12,7 +12,7 @@ I build end-to-end web applications, from database design and REST APIs to perfo
 |:---|:---|
 | Frontend | React, Next.js, TypeScript, Astro, Tailwind CSS |
 | Backend | Node.js, Express, REST APIs |
-| Mobile | Flutter |
+| Mobile | Flutter, React Native
 | Database | MongoDB, MySQL, Firebase |
 | Tools | GCP, Git, Docker, Sass |
 
